@@ -155,7 +155,7 @@ void fprintItemE(FILE *stream, itemE tabela){
 	itemE aux = tabela;
 
 	while(aux->prox!=NULL){
-		fprintf(stream, "%s ->", aux->valor);
+		fprintf(stream, "%s -> ", aux->valor);
 		aux = aux->prox;
 	}
 
@@ -199,15 +199,15 @@ int main(){
 			fprintf(rel, "    rem %s\n", chave);
 			break;
 		default:
-			fprintf(rel, "ERROR! NOT VALID OPERATION");
-			printf("ERROR! NOT VALID OPERATION");
+			fprintf(rel, "ERROR! NOT VALID OPERATION\n");
+			printf("ERROR! NOT VALID OPERATION\n");
 			break;
 		}
 	}
 	fclose(ent);
 
-	fprintf(rel, "Total de colisoes: %d\n", COLISOES);
-	fprintf(rel, "Tabela Enderecamento Aberto:\n");
+	fprintf(rel, "\nTotal de colisoes: %d\n", COLISOES);
+	fprintf(rel, "\nTabela Enderecamento Aberto:\n");
 	int nChaves = fprintA(rel, tabelaA);
 
 	fprintf(rel, "\nTotal de chaves armazenadas:%d\n", nChaves);

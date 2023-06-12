@@ -33,4 +33,4 @@ r Gerso
 
 ## Obrigado
 
-![](https://media.tenor.com/C3SquzlygCYAAAAC/honkai-star-rail-pela.gif)
+![Pela lendo](https://upload-os-bbs.hoyolab.com/upload/2022/09/02/102177407/3cf56da0de59ffd6a6a3706e089e5bcd_8488090151786451384.gif)
